@@ -25,5 +25,7 @@ git commit -m "Now implements/corrects this/that"
 git push
 ```
 
+And then send a Pull Request to the main repo.
+
 ## Branching
 
