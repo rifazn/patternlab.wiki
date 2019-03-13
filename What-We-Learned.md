@@ -3,5 +3,7 @@ This page will list them.
 
 # Concepts
 
+- Encoding the Input Layer in One-hot manner
+
 # Libraries
 
