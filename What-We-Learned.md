@@ -7,6 +7,7 @@ This page will list them.
 - Softmax function
 - Neural Network
 - Encoding the Input Layer in One-hot manner
+- Back Propagation
 
 # Libraries
 
