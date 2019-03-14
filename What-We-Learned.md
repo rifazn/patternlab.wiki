@@ -3,7 +3,11 @@ This page will list them.
 
 # Concepts
 
+- Skip gram model
+- Softmax function
+- Neural Network
 - Encoding the Input Layer in One-hot manner
 
 # Libraries
 
+- PyTorch
